@@ -5,6 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://galleyease.pages.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#f7f5ef">
   <meta name="description" content="Discover practical, renter-friendly kitchen organization ideas and smart storage solutions for small homes and apartments.">
   <meta name="theme-color" content="#f7f5ef">
   <title>GalleyEase | Smart Storage. Simpler Kitchens.</title>
@@ -50,6 +52,10 @@
       letter-spacing: -1px;
     }
     .logo span { color: var(--gold); }
+    .brand-logo { display: flex; align-items: center; flex-shrink: 0; }
+    .brand-logo img { display: block; width: 250px; max-width: 100%; height: auto; }
+    footer .brand-logo img { filter: brightness(0) invert(1); }
+    @media(max-width: 760px) { .brand-logo img { width: 220px; } }
     nav { display: flex; gap: 27px; align-items: center; }
     nav a { font-size: 14px; font-weight: 600; }
     nav a:hover { color: var(--gold); }
@@ -232,7 +238,7 @@
 
 <header>
   <div class="container nav">
-    <a class="logo" href="/">Galley<span>Ease</span></a>
+    <a class="brand-logo" href="/" aria-label="GalleyEase home"><img src="/assets/galleyease-logo.svg" alt="GalleyEase — Smart Kitchen. Organized Living." width="980" height="230"></a>
     <nav>
       <a href="#home">Home</a>
       <a href="/storage-ideas">Storage Ideas</a>
@@ -503,7 +509,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="logo" href="#">Galley<span>Ease</span></a>
+        <a class="brand-logo" href="/" aria-label="GalleyEase home"><img src="/assets/galleyease-logo.svg" alt="GalleyEase — Smart Kitchen. Organized Living." width="980" height="230"></a>
         <p>Practical, renter-friendly kitchen organization ideas for small homes and apartments.</p>
       </div>
       <div class="footer-links">
